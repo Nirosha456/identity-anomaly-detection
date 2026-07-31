@@ -46,9 +46,9 @@ This tool monitors user login activities and identifies account takeovers and se
    ```
 
 2. **Prepare your data**
-> *Note: Raw 400k+ event CSV logs are excluded via `.gitignore` for repository performance. Run `python src/preprocess.py` to generate feature sets locally.*
+   > **Dataset Provenance & Scale:** Built upon the [Kaggle Login Data Set for Risk-Based Authentication (RBA Dataset)](https://www.kaggle.com/datasets/dasgroup/rba-dataset/data), sampled and programmatically augmented to **400,000+ login events** to simulate enterprise UEBA scale. Raw data CSVs are excluded via `.gitignore` for repository efficiency. Run `python src/preprocess.py` to generate feature sets locally.
 
-   - Place your login data in `data/login_data.csv`
+   - Place your raw login data in `data/login_data.csv`
    - Required columns: User ID, Login Timestamp, Device Type, Country, Login Successful, Round-Trip Time [ms], IP Address, Is Account Takeover
 
 3. **Run the analysis**
