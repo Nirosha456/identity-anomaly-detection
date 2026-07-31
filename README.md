@@ -12,7 +12,7 @@ This tool monitors user login activities and identifies account takeovers and se
 - **Risk progression**: Escalating threat patterns over time
 - **Advanced persistent threats**: Sophisticated attack patterns
 
-##  Enterprise UI Showcase & Analytics Dashboard
+## Enterprise UI Showcase & Analytics Dashboard
 
 | Enterprise Overview & Telemetry Scale | Custom Ensemble Model Architecture |
 | :---: | :---: |
@@ -46,6 +46,8 @@ This tool monitors user login activities and identifies account takeovers and se
    ```
 
 2. **Prepare your data**
+> *Note: Raw 400k+ event CSV logs are excluded via `.gitignore` for repository performance. Run `python src/preprocess.py` to generate feature sets locally.*
+
    - Place your login data in `data/login_data.csv`
    - Required columns: User ID, Login Timestamp, Device Type, Country, Login Successful, Round-Trip Time [ms], IP Address, Is Account Takeover
 
@@ -137,8 +139,9 @@ This tool monitors user login activities and identifies account takeovers and se
 - **Trend Line Analysis**: Mathematical slope calculations showing risk progression rates
 - **Interactive Risk Progression**: Color-coded markers by risk level with diamond highlights for high-risk events
 
-### Dashboard Overview
-- **Detection Metrics**: Takeover detection rates and percentage breakdowns
+### Dashboard Overview (See Visual Showcase Above)
+- **Interactive Analytics:** Real-time KPI telemetry cards, ensemble weight distributions, and Plotly risk trend graphs.
+- **Detection Metrics:** Takeover detection rates and percentage breakdowns
 - **Risk Distribution Charts**: Bar graphs showing low/medium/high alert distributions
 - **Key Performance Indicators**: Real-time metrics with detection percentages
 - **Takeover Detection Summary**: Specialized metrics for account compromise events
