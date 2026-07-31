@@ -12,6 +12,18 @@ This tool monitors user login activities and identifies account takeovers and se
 - **Risk progression**: Escalating threat patterns over time
 - **Advanced persistent threats**: Sophisticated attack patterns
 
+## 📊 Enterprise UI Showcase & Analytics Dashboard
+
+| Enterprise Overview & Telemetry Scale | Custom Ensemble Model Architecture |
+| :---: | :---: |
+| ![Dashboard Overview](assets/dashboard_overview.png) | ![Model Architecture](assets/model_architecture.png) |
+| Enterprise KPI tracking across **400,000+ authentication logs** | Weighted ML Ensemble (**Isolation Forest 70%**, **OC-SVM 20%**, **LOF 5%**, **Elliptic Envelope 5%**) |
+
+| User Risk Progression & Trend Trajectory | Real-Time Scorer & Explainable AI |
+| :---: | :---: |
+| ![Risk Progression Trend](assets/risk_progression_trend.png) | ![Realtime Scorer](assets/realtime_scorer.png) |
+| **Plotly time-series** showcasing linear regression slopes and risk thresholds | Sub-second feature extraction with **takeover boost breakdown** |
+
 ## System Architecture
 
 ### Enhanced Detection Engine
