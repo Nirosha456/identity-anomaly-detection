@@ -12,7 +12,7 @@ This tool monitors user login activities and identifies account takeovers and se
 - **Risk progression**: Escalating threat patterns over time
 - **Advanced persistent threats**: Sophisticated attack patterns
 
-## 📊 Enterprise UI Showcase & Analytics Dashboard
+##  Enterprise UI Showcase & Analytics Dashboard
 
 | Enterprise Overview & Telemetry Scale | Custom Ensemble Model Architecture |
 | :---: | :---: |
